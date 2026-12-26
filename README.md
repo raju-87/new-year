@@ -1,0 +1,1 @@
+AS A New Challenge Iam Learning Javascript so i implented some concepts to strenghten my basics and promises and writing promisifed versions of readfile and settimeout so get  more indepth understanding of async js
